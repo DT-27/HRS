@@ -1,0 +1,22 @@
+{
+  "name": "health-report-system",
+  "version": "1.0.0",
+  "description": "Health record system",
+  "main": "HRS.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "health"
+  ],
+  "author": "timi",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "mongoose": "^8.17.1"
+  }
+}
