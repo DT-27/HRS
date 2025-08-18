@@ -4,8 +4,8 @@
   "description": "Health record system",
   "main": "HRS.js",
   "scripts": {
-    "start": "node app.js",
-    "dev": "nodemon app.js"
+    "start": "node HRS.js",
+    "dev": "nodemon HRS.js"
   },
   "keywords": [
     "health"
