@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Patient Profile - Alison Smith</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    body { background-color: #f8f9fa; }
+    .header-bar { background: #0d6efd; color: white; padding: 1.5rem 0; }
+    .profile-section { background: #ffffff; padding: 2rem; border-radius: 8px; margin-bottom: 2rem; }
+    .section-title { border-bottom: 2px solid #dee2e6; margin-bottom: 1rem; padding-bottom: 0.5rem; }
+    .status-badge { font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header-bar text-center">
+    <div class="container">
+      <h1><i class="bi bi-person-heart me-2"></i>Patient Details</h1>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container py-5">
+
+    <!-- Profile Section -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Patient Profile</h3>
+      <div class="row">
+        <div class="col-md-6">
+          <p><strong>Full Name:</strong> Alison Smith</p>
+          <p><strong>Patient ID:</strong> #AS-0245</p>
+          <p><strong>Date of Birth:</strong> March 5, 1978</p>
+          <p><strong>Sex:</strong> Female</p>
+        </div>
+        <div class="col-md-6">
+          <p><strong>Blood Type:</strong> A-</p>
+          <p><strong>Allergies:</strong> Shellfish (hives, swelling)</p>
+          <p><strong>Contact:</strong> (789) 654-3210</p>
+          <p><strong>Email:</strong> alison.smith@email.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Medical Condition -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Medical Condition</h3>
+      <p class="patient-summary">
+        Alison is a 47-year-old female with a history of <strong>Type 2 Diabetes Mellitus</strong> diagnosed 12 years ago. She also has <strong>hypertension</strong> and has been under close monitoring for early signs of diabetic nephropathy. Lifestyle management has been challenging due to a sedentary job and irregular eating habits.
+      </p>
+      <p>
+        Her most recent HbA1c (June 2025) was <strong>8.2%</strong>, indicating suboptimal glycemic control. She has mild background diabetic retinopathy but no evidence of proliferative changes. Blood pressure remains borderline elevated despite medication. Patient acknowledges difficulty with consistent dietary restrictions and exercise.
+      </p>
+      <p><strong>Last Visit:</strong> June 18, 2025</p>
+      <p><strong>Status:</strong> <span class="badge bg-warning text-dark status-badge">Requires Close Monitoring</span></p>
+    </div>
+
+    <!-- Medications -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Current Medications</h3>
+      <ul class="list-group">
+        <li class="list-group-item"><strong>Metformin</strong> - 1000mg twice daily (first-line diabetes management)</li>
+        <li class="list-group-item"><strong>Insulin Glargine</strong> - 20 units at bedtime (long-acting insulin for glycemic control)</li>
+        <li class="list-group-item"><strong>Lisinopril</strong> - 10mg daily (for hypertension & kidney protection)</li>
+        <li class="list-group-item"><strong>Atorvastatin</strong> - 20mg daily (to reduce cardiovascular risk)</li>
+        <li class="list-group-item"><strong>Aspirin</strong> - 81mg daily (cardiovascular prophylaxis)</li>
+      </ul>
+    </div>
+
+    <!-- Medical History -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Medical History</h3>
+      <ul>
+        <li>2025-06-18: HbA1c 8.2%. Insulin regimen adjusted. Counseled on strict dietary adherence.</li>
+        <li>2024-11-05: Diagnosed with mild diabetic retinopathy during routine ophthalmology visit.</li>
+        <li>2023-07-20: Hospitalized for hyperglycemia (blood glucose 380 mg/dL) after missed insulin doses.</li>
+        <li>2019-04-12: Hypertension diagnosis; started on lisinopril.</li>
+        <li>2013-09-15: Diagnosed with Type 2 Diabetes Mellitus.</li>
+      </ul>
+    </div>
+
+    <!-- Doctor’s Notes -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Doctor’s Notes</h3>
+      <div class="note-box">
+        <strong>June 18, 2025 - Dr. Patel:</strong><br>
+        Patient demonstrates poor glycemic control. Discussed importance of compliance with insulin regimen. Suggested enrolling in a structured diabetes management program. Strongly advised against skipping meals and encouraged at least 30 minutes of daily walking.
+      </div>
+      <div class="note-box">
+        <strong>Nov 05, 2024 - Dr. Lewis (Ophthalmology):</strong><br>
+        Mild non-proliferative retinopathy detected. No immediate intervention required but regular annual eye exams recommended. Alerted primary care for tighter glucose and BP control.
+      </div>
+      <div class="note-box">
+        <strong>July 20, 2023 - ER Report:</strong><br>
+        Hyperglycemic crisis after missed insulin doses. Patient stabilized with IV fluids and insulin drip. Education given on insulin adherence and importance of self-monitoring blood sugar.
+      </div>
+    </div>
+
+    <!-- Back button -->
+    <div class="text-center mt-5">
+      <a href="/records" class="btn btn-outline-success"><i class="bi bi-arrow-left-circle me-1"></i> Back to Dashboard</a>
+    </div>
+
+  </div>
+</body>
+</html>

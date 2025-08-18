@@ -1,139 +1,151 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title> add new</title>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Add New Patient</title>
 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
 
-<link rel="stylesheet" href="../style/style.css">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
 
-  </head>
-  <body>
-    <!-- Modal Form -->
-<div id="addPatientModal" class="modal fade" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-lg">
-    <div class="modal-content">
+    .form-section {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
 
-      <form id="patientForm">
-        <div class="modal-header">
-          <h5 class="modal-title"><i class="bi bi-person-plus me-2"></i>Add New Patient</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
+    .form-title {
+      margin-bottom: 2rem;
+      border-bottom: 2px solid #dee2e6;
+      padding-bottom: 0.75rem;
+    }
 
-        <div class="modal-body">
-          <div class="row g-3">
-            <div class="col-md-6">
+    .btn-circle {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 1.5rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container my-5">
+    <div class="form-section">
+      <h2 class="form-title text-primary"><i class="bi bi-person-plus-fill me-2"></i>Add New Patient</h2>
+
+      <form method="POST" action="/addpa">
+        <div class="row g-4">
+          <!-- Left Column -->
+          <div class="col-md-6">
+            <div class="mb-3">
               <label class="form-label">Full Name</label>
-              <input type="text" class="form-control" name="name" required />
+              <input type="text" class="form-control" placeholder="e.g. Jane Doe" name="name" required>
             </div>
-            <div class="col-md-6">
+            <div class="mb-3">
               <label class="form-label">Patient ID</label>
-              <input type="text" class="form-control" name="id" required />
+              <input type="text" class="form-control" placeholder="e.g. 12345" name="ID" required>
             </div>
-            <div class="col-md-6">
+            <div class="mb-3">
               <label class="form-label">Date of Birth</label>
-              <input type="date" class="form-control" name="dob" required />
+              <input type="date" class="form-control" required name="DOB">
             </div>
-            <div class="col-md-6">
+            <div class="mb-3">
               <label class="form-label">Sex</label>
-              <select class="form-select" name="sex" required>
-                <option selected disabled>Choose...</option>
+              <select class="form-select" required name="gender">
+                <option disabled selected>Choose...</option>
                 <option>Male</option>
                 <option>Female</option>
                 <option>Other</option>
               </select>
             </div>
-            <div class="col-md-6">
-              <label class="form-label">Recent Visit</label>
-              <input type="date" class="form-control" name="visit" required />
+            <div class="mb-3">
+              <label class="form-label">Blood Type</label>
+              <select class="form-select" required name="bloodType">
+                <option disabled selected>Choose...</option>
+                <option>O+</option>
+                <option>O-</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+              </select>
             </div>
-            <div class="col-md-6">
+            <div class="mb-3">
+              <label class="form-label">Allergies</label>
+              <input type="text" class="form-control" placeholder="e.g. Penicillin" name="allergies">
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="col-md-6">
+            <div class="mb-3">
+              <label class="form-label">Contact Number</label>
+              <input type="tel" class="form-control" placeholder="e.g. (123) 456-7890" name="number">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" placeholder="e.g. jane.doe@example.com" name="email">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Last Visit</label>
+              <input type="date" class="form-control" required name="visit">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Medical Condition</label>
+              <textarea class="form-control" rows="3" placeholder="Brief description of condition..." name="condition"></textarea>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Current Medications</label>
+              <textarea class="form-control" rows="3" placeholder="List medications..." name="medications"></textarea>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Medical History</label>
+              <textarea class="form-control" rows="3" placeholder="Brief description of History..." name="history"></textarea>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Doctor's remark</label>
+              <textarea class="form-control" rows="3" placeholder="..." name="remark"></textarea>
+            </div>
+            <div class="mb-3">
               <label class="form-label">Status</label>
-              <select class="form-select" name="status" required>
-                <option selected disabled>Choose status...</option>
-                <option value="Stable" data-class="text-success">Stable</option>
-                <option value="Critical" data-class="text-danger">Critical</option>
-                <option value="Recovering" data-class="text-success">Recovering</option>
-                <option value="Scheduled for Surgery" data-class="text-primary">Scheduled for Surgery</option>
-                <option value="Admitted" data-class="text-primary">Admitted</option>
-                <option value="Under observation" data-class="text-warning">Under observation</option>
-                <option value="Referred" data-class="text-muted">Referred</option>
-                <option value="Deceased" data-class="text-danger">Deceased</option>
+              <select class="form-select" required name="status">
+                <option disabled selected>Choose status...</option>
+                <option>Stable</option>
+                <option>Critical</option>
+                <option>Recovering</option>
+                <option>Scheduled for Surgery</option>
+                <option>Admitted</option>
+                <option>Under observation</option>
+                <option>Referred</option>
+                <option>Deceased</option>
               </select>
             </div>
           </div>
         </div>
 
-        <div class="modal-footer">
-          <button type="submit" class="btn btn-success">Add Patient</button>
+        <div class="text-end mt-4">
+          <button type="submit" class="btn btn-success px-4"><i class="bi bi-save me-2"></i>Save Patient</button>
         </div>
       </form>
+    </div>
 
+    <div class="text-center mt-4">
+      <a href="/records" class="btn btn-outline-primary"><i class="bi bi-arrow-left-circle me-2"></i>Back to Dashboard</a>
     </div>
   </div>
-</div>
 
-  <script>
-  document.addEventListener("DOMContentLoaded", function () {
-    const form = document.getElementById("patientForm");
-    const modalEl = document.getElementById("addPatientModal");
-    const modal = new bootstrap.Modal(modalEl);
-    const container = document.querySelector(".row.g-4");
-
-    document.getElementById("addPatientBtn").addEventListener("click", () => {
-      modal.show();
-    });
-
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-
-      const data = new FormData(form);
-      const name = data.get("name");
-      const id = data.get("id");
-      const dob = data.get("dob");
-      const sex = data.get("sex");
-      const visit = data.get("visit");
-      const status = data.get("status");
-
-      // Determine status class
-      let statusClass = "text-muted";
-      switch (status.toLowerCase()) {
-        case "stable": statusClass = "text-success"; break;
-        case "critical": statusClass = "text-danger"; break;
-        case "recovering": statusClass = "text-success"; break;
-        case "scheduled for surgery": statusClass = "text-primary"; break;
-        case "admitted": statusClass = "text-primary"; break;
-        case "under observation": statusClass = "text-warning"; break;
-        case "referred": statusClass = "text-muted"; break;
-        case "deceased": statusClass = "text-danger"; break;
-      }
-
-      const newCard = document.createElement("div");
-      newCard.className = "col-md-6 col-lg-4";
-      newCard.innerHTML = `
-        <div class="card patient-card position-relative shadow-sm">
-          <a href="#" class="stretched-link card-link-overlay"></a>
-          <div class="card-body">
-            <h5 class="card-title"><i class="bi bi-person-circle me-1 text-primary"></i>${name}</h5>
-            <div class="patient-info mb-2">
-              <p class="mb-1"><strong>ID:</strong> #${id}</p>
-              <p class="mb-1"><strong>DOB:</strong> ${new Date(dob).toLocaleDateString()}</p>
-              <p class="mb-1"><strong>Sex:</strong> ${sex}</p>
-            </div>
-            <p class="card-text text-muted">
-              Recent Visit: ${new Date(visit).toLocaleDateString()}<br>
-              <span class="card-status ${statusClass}">Status: ${status}</span>
-            </p>
-          </div>
-        </div>
-      `;
-      container.prepend(newCard);
-      form.reset();
-      modal.hide();
-    });
-  });
-</script>
-
-  </body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>

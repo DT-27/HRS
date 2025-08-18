@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Patient Profile - <%= patient.name %></title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Header -->
+  <div class="header-bar text-center bg-primary text-white py-4">
+    <h1><i class="bi bi-person-lines-fill me-2"></i>Patient Details</h1>
+  </div>
+
+  <!-- Profile -->
+  <div class="container py-5">
+    <div class="profile-section mb-4 bg-white p-4 rounded shadow-sm">
+      <h3>Patient Profile</h3>
+      <div class="row">
+        <div class="col-md-6">
+          <p><strong>Full Name:</strong> <%= patient.name %></p>
+          <p><strong>Patient ID:</strong> #<%= patient.ID %></p>
+          <p><strong>Date of Birth:</strong> <%= patient.DOB %></p>
+          <p><strong>Sex:</strong> <%= patient.gender %></p>
+        </div>
+        <div class="col-md-6">
+          <p><strong>Blood Type:</strong> <%= patient.bloodType %></p>
+          <p><strong>Allergies:</strong> <%= patient.allergies %></p>
+          <p><strong>Contact:</strong> <%= patient.number %></p>
+          <p><strong>Email:</strong> <%= patient.email %></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-section mb-4 bg-white p-4 rounded shadow-sm">
+      <h3>Medical Condition</h3>
+      <p><%= patient.condition %></p>
+      <p><strong>Last Visit:</strong> <%= patient.visit %></p>
+      <p><strong>Status:</strong> <span class="badge bg-success"><%= patient.status %></span></p>
+    </div>
+
+    <% if (patient.medications.length) { %>
+    <div class="profile-section mb-4 bg-white p-4 rounded shadow-sm">
+      <h3>Current Medications</h3>
+      <ul class="list-group">
+        <% patient.medications.forEach(med => { %>
+          <li class="list-group-item"><%= med %></li>
+        <% }) %>
+      </ul>
+    </div>
+    <% } %>
+
+    <% if (patient.history.length) { %>
+    <div class="profile-section mb-4 bg-white p-4 rounded shadow-sm">
+      <h3>Medical History</h3>
+      <ul>
+        <% patient.history.forEach(h => { %>
+          <li><%= h %></li>
+        <% }) %>
+      </ul>
+    </div>
+    <% } %>
+
+    <% if (patient.remark) { %>
+    <div class="profile-section mb-4 bg-white p-4 rounded shadow-sm">
+      <h3>Doctor’s Notes</h3>
+      <div class="note-box p-3 bg-light border-start border-primary">
+        <%= patient.remark %>
+      </div>
+    </div>
+    <% } %>
+
+    <div class="text-center mt-5">
+      <a href="/records" class="btn btn-outline-primary">
+        <i class="bi bi-arrow-left-circle me-1"></i> Back to Dashboard
+      </a>
+    </div>
+  </div>
+</body>
+</html>

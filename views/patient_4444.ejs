@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Patient Profile - Denny Carter</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    body { background-color: #f8f9fa; }
+    .header-bar { background: #0d6efd; color: white; padding: 1.5rem 0; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    .profile-section { background: #ffffff; padding: 2rem; border-radius: 8px; box-shadow: 0 6px 15px rgba(0,0,0,0.05); }
+    .section-title { border-bottom: 2px solid #dee2e6; margin-bottom: 1rem; padding-bottom: 0.5rem; }
+    .patient-summary { font-size: 1.1rem; }
+    .note-box { background: #f1f3f5; border-left: 4px solid #0d6efd; padding: 1rem; margin-bottom: 1rem; border-radius: 5px; }
+    .status-badge { font-size: 0.95rem; padding: 0.35em 0.75em; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header-bar text-center">
+    <div class="container">
+      <h1><i class="bi bi-person-lines-fill me-2"></i>Patient Details</h1>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container py-5">
+
+    <!-- Profile Section -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Patient Profile</h3>
+      <div class="row">
+        <div class="col-md-6">
+          <p><strong>Full Name:</strong> Denny Carter</p>
+          <p><strong>Patient ID:</strong> #DC-0087</p>
+          <p><strong>Date of Birth:</strong> October 22, 1980</p>
+          <p><strong>Sex:</strong> Male</p>
+        </div>
+        <div class="col-md-6">
+          <p><strong>Blood Type:</strong> O+</p>
+          <p><strong>Allergies:</strong> Penicillin (rash and hives)</p>
+          <p><strong>Contact:</strong> (456) 789-0123</p>
+          <p><strong>Email:</strong> denny.carter@email.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Medical Condition -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Medical Condition</h3>
+      <p class="patient-summary">
+        Denny is a 44-year-old male who has been struggling with <strong>chronic lower back pain</strong> for the last 6 years, following a workplace injury. Imaging studies reveal degenerative disc disease at the L4-L5 level, with intermittent nerve compression leading to sciatica-like symptoms in his right leg.
+      </p>
+      <p>
+        Over the past year, the patient has experienced flare-ups every 2–3 months, often triggered by prolonged sitting or lifting activities. Pain intensity averages 6/10 during flare-ups, limiting mobility and work productivity. He also reports sleep disturbance due to nighttime pain.
+      </p>
+      <p><strong>Last Visit:</strong> July 10, 2025</p>
+      <p><strong>Status:</strong> <span class="badge bg-info status-badge">Stable but Chronic</span></p>
+    </div>
+
+    <!-- Medications -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Current Medications</h3>
+      <ul class="list-group">
+        <li class="list-group-item"><strong>Ibuprofen</strong> - 400mg as needed (NSAID for pain and inflammation)</li>
+        <li class="list-group-item"><strong>Cyclobenzaprine</strong> - 10mg nightly (Muscle relaxant for spasms)</li>
+        <li class="list-group-item"><strong>Gabapentin</strong> - 300mg twice daily (Neuropathic pain management)</li>
+        <li class="list-group-item"><strong>Topical Lidocaine patches</strong> - as needed (Local pain relief)</li>
+      </ul>
+    </div>
+
+    <!-- Medical History -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Medical History</h3>
+      <ul>
+        <li>2025-07-10: MRI confirmed degenerative disc progression. Conservative management advised, patient opted against surgical intervention.</li>
+        <li>2023-09-12: Began physical therapy sessions focusing on strengthening and flexibility. Partial improvement noted.</li>
+        <li>2020-06-03: Episode of severe sciatica; initiated gabapentin therapy.</li>
+        <li>2019-01-15: Documented workplace injury while lifting heavy equipment; onset of chronic lower back pain.</li>
+      </ul>
+    </div>
+
+    <!-- Doctor’s Notes -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Doctor’s Notes</h3>
+      <div class="note-box">
+        <strong>July 10, 2025 - Dr. Adams:</strong><br>
+        Patient reports persistent back pain with occasional right leg tingling. Re-discussed surgical options (discectomy), but patient declined. Recommended continuation of conservative therapy, posture training, and pain management regimen.
+      </div>
+      <div class="note-box">
+        <strong>March 22, 2024 - Dr. Foster:</strong><br>
+        Back pain flare-up after long driving trip. Adjusted gabapentin dosage and introduced lidocaine patches for breakthrough pain.
+      </div>
+      <div class="note-box">
+        <strong>September 14, 2023 - Dr. Wilson:</strong><br>
+        Patient showed mild improvement with physiotherapy but continues to struggle with compliance to exercise routines. Encouraged regular sessions and provided home exercise plan.
+      </div>
+    </div>
+
+    <!-- Back button -->
+    <div class="text-center mt-5">
+      <a href="/records" class="btn btn-outline-primary"><i class="bi bi-arrow-left-circle me-1"></i> Back to Dashboard</a>
+    </div>
+
+  </div>
+</body>
+</html>

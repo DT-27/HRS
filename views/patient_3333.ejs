@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Patient Profile - Richard Miles</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    body { background-color: #f8f9fa; }
+    .header-bar { background: #0d6efd; color: white; padding: 1.5rem 0; }
+    .profile-section { background: #ffffff; padding: 2rem; border-radius: 8px; margin-bottom: 2rem; }
+    .section-title { border-bottom: 2px solid #dee2e6; margin-bottom: 1rem; padding-bottom: 0.5rem; }
+    .status-badge { font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header-bar text-center">
+    <div class="container">
+      <h1><i class="bi bi-person-lines-fill me-2"></i>Patient Details</h1>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container py-5">
+
+    <!-- Profile Section -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Patient Profile</h3>
+      <div class="row">
+        <div class="col-md-6">
+          <p><strong>Full Name:</strong> Richard Miles</p>
+          <p><strong>Patient ID:</strong> #RM-0021</p>
+          <p><strong>Date of Birth:</strong> March 14, 1975</p>
+          <p><strong>Sex:</strong> Male</p>
+        </div>
+        <div class="col-md-6">
+          <p><strong>Blood Type:</strong> A+</p>
+          <p><strong>Allergies:</strong> None known</p>
+          <p><strong>Contact:</strong> (987) 654-3210</p>
+          <p><strong>Email:</strong> richard.miles@email.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Medical Condition -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Medical Condition</h3>
+      <p class="patient-summary">
+        Richard is a 50-year-old male with a history of <strong>Type 2 Diabetes Mellitus</strong> diagnosed in 2015. Over the years, he has struggled with weight management and irregular adherence to dietary recommendations. His most recent HbA1c levels remain elevated (8.2%), indicating poor glycemic control despite pharmacological interventions.
+      </p>
+      <p>
+        During his last two visits, Richard also reported occasional tingling and numbness in his feet, suggestive of early <strong>peripheral neuropathy</strong>. Blood pressure has been moderately elevated, ranging between 140/90 – 150/95 mmHg, consistent with a diagnosis of <strong>hypertension</strong>.
+      </p>
+      <p><strong>Last Visit:</strong> July 25, 2025</p>
+      <p><strong>Status:</strong> <span class="badge bg-warning status-badge">At Risk</span></p>
+    </div>
+
+    <!-- Medications -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Current Medications</h3>
+      <ul class="list-group">
+        <li class="list-group-item"><strong>Metformin</strong> - 1000mg twice daily (Oral hypoglycemic)</li>
+        <li class="list-group-item"><strong>Lisinopril</strong> - 10mg daily (Blood pressure control, kidney protection)</li>
+        <li class="list-group-item"><strong>Insulin Glargine</strong> - 18 units nightly (Long-acting insulin for glycemic control)</li>
+        <li class="list-group-item"><strong>Atorvastatin</strong> - 40mg nightly (Cholesterol management)</li>
+      </ul>
+    </div>
+
+    <!-- Medical History -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Medical History</h3>
+      <ul>
+        <li>2025-05-10: Complained of numbness in extremities; early neuropathy suspected. Initiated vitamin B12 supplementation.</li>
+        <li>2023-12-19: HbA1c recorded at 8.4%. Insulin therapy initiated due to poor oral medication response.</li>
+        <li>2021-08-07: Hypertension diagnosed, started on lisinopril.</li>
+        <li>2015-03-20: Diagnosed with Type 2 Diabetes Mellitus.</li>
+      </ul>
+    </div>
+
+    <!-- Doctor’s Notes -->
+    <div class="profile-section mb-4">
+      <h3 class="section-title">Doctor’s Notes</h3>
+      <div class="note-box">
+        <strong>July 25, 2025 - Dr. Lewis:</strong><br>
+        Patient continues to exhibit poor glycemic control despite dual therapy. Advised strict adherence to insulin regimen and scheduled referral to a diabetes educator. Recommended foot care vigilance due to neuropathy risk.
+      </div>
+      <div class="note-box">
+        <strong>March 5, 2025 - Dr. Clarke:</strong><br>
+        Blood pressure moderately elevated. Patient counseled on sodium restriction and weight management. Increased lisinopril dosage from 5mg to 10mg daily.
+      </div>
+      <div class="note-box">
+        <strong>December 20, 2023 - Dr. Taylor:</strong><br>
+        Worsening HbA1c levels prompted initiation of insulin therapy. Patient expressed difficulty with dietary restrictions, advised to meet with nutritionist for structured meal planning.
+      </div>
+    </div>
+
+    <!-- Back button -->
+    <div class="text-center mt-5">
+      <a href="/records" class="btn btn-outline-success"><i class="bi bi-arrow-left-circle me-1"></i> Back to Dashboard</a>
+    </div>
+
+  </div>
+</body>
+</html>
